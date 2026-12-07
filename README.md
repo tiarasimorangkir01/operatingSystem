@@ -11,3 +11,4 @@ Program yang merupakan script Bash untuk menyimulasikan sistem penilaian  mahasi
 - Menghitung nilai akhir
 - Menentukan predikat dan status kelulusan
 - Memberikan Rekomendasi
+https://drive.google.com/drive/folders/1VkodXCTVGIdQSHLs4yGJ7XSdylNP4GKy?usp=sharing
